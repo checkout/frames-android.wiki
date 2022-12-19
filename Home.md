@@ -50,4 +50,4 @@ The project uses [dokka](https://kotlin.github.io/dokka) for document generation
 The published version of the documents are available in [master branch/docs](https://github.com/checkout/frames-android/tree/master/docs).
 
 All documentation in the `/docs` directory can be generated using the following custom command
-> `./gradlew :android-sdk:dokkaBuildAndExportDocs`
+> `./gradlew :android-sdk:dokkaGenerateDocumentation`
