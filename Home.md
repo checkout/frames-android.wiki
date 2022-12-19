@@ -1,7 +1,7 @@
 # Frames Android SDK
 
 ## Product details
-All product-related information is stored in `FramesConfig.kt` file.
+All product-related information is stored in `FramesConfig.kt` and `CheckoutConfig.kt` files.
 
  - `productVersion` indicates the library version
    - `productVersion` must contain `-SNAPSHOT` suffix unless the build corresponds to a tagged release
